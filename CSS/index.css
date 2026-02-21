@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    background: linear-gradient(135deg, #ff0000, #ffbc1e);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.contenedor{
+    text-align:center;
+}
+
+.tarjeta{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    width:350px;
+    animation: aparecer 1s ease-in-out;
+}
+
+.tarjeta h1{
+    font-size:32px;
+    color:#ff0000;
+    margin-bottom:10px;
+}
+
+.tarjeta p{
+    margin-bottom:30px;
+    color:#444;
+}
+
+.botones{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:12px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.sesion{
+    background:#ff1e1e;
+    color:white;
+}
+
+.sesion:hover{
+    background:#ffbb00;
+    transform:scale(1.05);
+}
+
+.registro{
+    background:#ff1e1e;
+    color:white;
+}
+
+.registro:hover{
+    background:#ffbb00;
+    transform:scale(1.05);
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

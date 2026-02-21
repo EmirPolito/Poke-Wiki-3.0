@@ -1,0 +1,132 @@
+/* MAPAS */
+.mapas {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.mapas h2 {
+    font-size: 2.5rem;
+    color: rgb(0, 0, 0);
+}
+
+.descripcion {
+    max-width: 700px;
+    margin: 15px auto 50px;
+    color: #000000;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    align-items: stretch; /* 🔑 todas las cards mismo alto */
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+/* CONTENEDOR IMAGEN */
+.imagen {
+    position: relative;
+    width: 100%;
+    height: 180px;              /* 🔑 altura fija */
+    border-radius: 15px;
+    overflow: hidden;           /* 🔑 recorte limpio */
+    margin-bottom: 15px;
+    background: #eee;
+}
+
+/* IMAGEN REAL */
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* 🔑 NO se deforma */
+    object-position: center;    /* 🔑 centrada */
+    display: block;
+}
+
+/* NUMERO */
+.numero {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 2.3rem;
+    font-weight: bold;
+    color: rgba(255,255,255,0.7);
+}
+
+/* TEXTO */
+.card h3 {
+    margin: 10px 0 8px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    font-size: .95rem;
+    color: #555;
+    margin-bottom: 15px;
+    flex-grow: 1; /* 🔑 empuja el botón abajo */
+}
+
+/* TAGS */
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: .7rem;
+    color: white;
+    font-weight: bold;
+}
+
+.verde { background: #2ecc71; }
+.azul { background: #3498db; }
+.amarillo { background: #f1c40f; color:#000; }
+.morado { background: #9b59b6; }
+.rojo { background: #e74c3c; }
+.gris { background: #7f8c8d; }
+.rosa { background: #e84393; }
+.cian { background: #00cec9; }
+.naranja { background: #e67e22; }
+
+/* BOTON */
+.card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #ff6a00;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform .2s, background .2s;
+}
+
+.card button:hover {
+    background: #ff8c1a;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE EXTRA */
+@media (max-width: 600px) {
+    .imagen {
+        height: 150px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}

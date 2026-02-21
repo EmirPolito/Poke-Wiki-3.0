@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+/* HERO */
+.hero {
+    background: red;
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin-top: 10px;
+}
+
+/* MENU */
+.menu {
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+}
+
+.menu a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a.activo {
+    color: #facc15;
+    border-bottom: 3px solid #facc15;
+}
+
+.pie {
+    background-color: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

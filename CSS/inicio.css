@@ -1,0 +1,69 @@
+
+
+
+/* BOTON */
+
+.btn{
+    display: inline-block;
+    background: #0d1b2a;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 10px;
+}
+
+.btn:hover{
+    background: #1b263b;
+}
+
+
+/* BLOQUES */
+
+.bloque{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.bloque-texto{
+    max-width: 500px;
+}
+
+.bloque-texto h2{
+    color: #ff3131;
+    margin-bottom: 15px;
+}
+
+.bloque-img img{
+    width: 350px;
+}
+
+
+/* BLOQUE INVERTIDO */
+
+.bloque-invertido{
+    flex-direction: row-reverse;
+}
+
+
+/* BANNER */
+
+.banner{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg,#0d1b2a,#1b263b);
+    color: white;
+}
+
+.banner h2{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.banner p{
+    margin-bottom: 20px;
+}

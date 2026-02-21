@@ -1,0 +1,115 @@
+/* CONTENIDO */
+.contenido {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contenido h2 {
+    color: #ff6a00;
+    font-size: 2.3rem;
+}
+
+.intro {
+    max-width: 700px;
+    margin: 15px auto 50px;
+    color: #555;
+}
+
+/* REGION */
+.region {
+    margin-bottom: 60px;
+}
+
+.region h3 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* IMG */
+.img-box {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-box img {
+    max-height: 160px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* TEXTO */
+.card h4 {
+    margin: 15px 0;
+}
+
+.evo {
+    font-size: .85rem;
+    color: #666;
+}
+
+/* TIPOS */
+.tipo {
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: .7rem;
+    color: white;
+}
+
+.planta { background: #22c55e; }
+.fuego { background: #ef4444; }
+.agua { background: #3b82f6; }
+
+/* STATS */
+.stat {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.barra {
+    background: #e5e7eb;
+    height: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.valor {
+    height: 100%;
+    width: 60%;
+    background: #22c55e;
+}
+
+.valor.atk {
+    background: #ef4444;
+}
+
+.valor.fuerte {
+    width: 80%;
+}
+
+/* GEN */
+.gen {
+    padding: 4px 10px;
+    border-radius: 15px;
+    color: white;
+    font-size: .75rem;
+}
+
+.gen1 { background: #fb7185; }
+.gen2 { background: #60a5fa; }
